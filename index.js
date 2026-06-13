@@ -85,8 +85,4 @@ const subtract = (a, b) => a - b;
 const multiply = (a, b) => a * b;
 
 // Exporting functions so your evaluator can test them easily!
-module.exports = {
-    calculateRectangleArea, isProfitable, checkCharStatus, isNumberOrString,
-    isPrime, getTypeOfValue, calculateTriangleArea, printGreaterNumber, printOwnName,
-    greetUser, isEven, performOperation, add, subtract, multiply
-};
+
